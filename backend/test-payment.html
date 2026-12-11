@@ -69,7 +69,6 @@
               razorpay_signature: response.razorpay_signature,
             }),
           });
-
           const verifyData = await verifyRes.json();
 
           if (verifyRes.ok) {
