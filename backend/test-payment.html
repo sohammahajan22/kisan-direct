@@ -39,12 +39,10 @@
         },
       });
       const createData = await createRes.json();
-
       if (!createRes.ok) {
         statusMsg.innerText = "Error: " + (createData.error || "Kuch galat hua");
         return;
       }
-
       statusMsg.innerText = "Razorpay checkout khul raha hai...";
 
       const options = {
