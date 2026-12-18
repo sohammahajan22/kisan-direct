@@ -148,7 +148,6 @@ function Navbar() {
               🚜 Farmer Orders
             </Link>
           )}
-
           {/* FARMER DASHBOARD - FARMER ONLY */}
           {isFarmer && (
             <Link
