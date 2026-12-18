@@ -157,7 +157,6 @@ function Navbar() {
               📊 Dashboard
             </Link>
           )}
-
           {/* PROFILE - BOTH */}
           <Link
             to="/profile"
